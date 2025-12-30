@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Data Deletion Request - Mudiwadiwa. Learn how to request deletion of your personal data.">
+    <title>Data Deletion | Mudiwadiwa</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="legal.css">
+</head>
+
+<body>
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><img src="logo.png" alt="Mudiwadiwa Logo" style="height: 50px; margin-right: 10px;"><span class="logo-text">Mudiwadiwa</span><span
+                    class="logo-subtext">Traditional Beauty</span></a>
+            <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#products" class="nav-link">Products</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="index.html#contact" class="nav-btn">Shop Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="legal-hero">
+        <div class="container">
+            <h1>Data Deletion Request</h1>
+            <p>Request the removal of your personal data</p>
+        </div>
+    </section>
+
+    <section class="legal-content">
+        <div class="container">
+            <div class="legal-card">
+                <p class="last-updated"><i class="fas fa-calendar-alt"></i> Last Updated: December 30, 2024</p>
+
+                <div class="legal-section">
+                    <h2>Your Right to Data Deletion</h2>
+                    <p>At Mudiwadiwa, we respect your privacy and your right to control your personal data.
+                        You have the right to request the deletion of your personal information from our records at any
+                        time.</p>
+                    <p>This page explains what data we may hold, how to request deletion, and what to expect from the
+                        process.</p>
+                </div>
+
+                <div class="legal-section">
+                    <h2>What Data We May Hold</h2>
+                    <p>Depending on your interactions with us, we may have collected the following information:</p>
+                    <div class="data-grid">
+                        <div class="data-item">
+                            <i class="fas fa-user"></i>
+                            <h4>Personal Details</h4>
+                            <p>Name, phone number, email address</p>
+                        </div>
+                        <div class="data-item">
+                            <i class="fas fa-calendar-check"></i>
+                            <h4>Appointment History</h4>
+                            <p>Past bookings and service records</p>
+                        </div>
+                        <div class="data-item">
+                            <i class="fas fa-heart"></i>
+                            <h4>Preferences</h4>
+                            <p>Service preferences and notes</p>
+                        </div>
+                        <div class="data-item">
+                            <i class="fas fa-envelope"></i>
+                            <h4>Communications</h4>
+                            <p>Messages and inquiries sent to us</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="legal-section">
+                    <h2>How to Request Data Deletion</h2>
+                    <p>You can request deletion of your personal data through any of the following methods:</p>
+
+                    <div class="deletion-methods">
+                        <div class="method-card">
+                            <div class="method-icon"><i class="fab fa-whatsapp"></i></div>
+                            <h4>WhatsApp</h4>
+                            <p>Send us a message requesting data deletion</p>
+                            <a href="https://wa.me/263773009040?text=Hello%2C%20I%20would%20like%20to%20request%20deletion%20of%20my%20personal%20data%20from%20Mudiwadiwa.%20My%20name%20is%3A%20"
+                                class="btn btn-primary"><span>Message Us</span></a>
+                        </div>
+                        <div class="method-card">
+                            <div class="method-icon"><i class="fas fa-phone-alt"></i></div>
+                            <h4>Phone Call</h4>
+                            <p>Call us directly to make your request</p>
+                            <a href="tel:+263773009040" class="btn btn-primary"><span>+263 77 300 9040</span></a>
+                        </div>
+                        <div class="method-card">
+                            <div class="method-icon"><i class="fas fa-store"></i></div>
+                            <h4>In Person</h4>
+                            <p>Visit our shop to submit your request</p>
+                            <p class="method-address">Shop 10, Budiriro 4 Shopping Centre</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="legal-section">
+                    <h2>Data Deletion Request Form</h2>
+                    <p>Alternatively, you can submit your request using the form below:</p>
+
+                    <form class="deletion-form" id="deletionForm">
+                        <div class="form-group">
+                            <label for="fullName">Full Name <span class="required">*</span></label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name"
+                                required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email"
+                                    placeholder="Your email (if provided to us)">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="phone" name="phone" placeholder="Phone used for bookings"
+                                    required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="dataType">What data would you like deleted?</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label"><input type="checkbox" name="dataType" value="all"
+                                        checked> All my personal data</label>
+                                <label class="checkbox-label"><input type="checkbox" name="dataType"
+                                        value="appointments"> Appointment history only</label>
+                                <label class="checkbox-label"><input type="checkbox" name="dataType" value="marketing">
+                                    Marketing/promotional data only</label>
+                                <label class="checkbox-label"><input type="checkbox" name="dataType"
+                                        value="communications"> Communication records only</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="reason">Reason for deletion (optional)</label>
+                            <textarea id="reason" name="reason" rows="3"
+                                placeholder="Help us improve by sharing why you're requesting deletion"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label consent-label">
+                                <input type="checkbox" name="consent" required>
+                                I confirm that I am the owner of this data or authorized to make this request on their
+                                behalf.
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Submit Deletion Request</span>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="legal-section">
+                    <h2>What Happens Next</h2>
+                    <div class="process-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Verification</h4>
+                                <p>We will verify your identity to ensure the request is legitimate. This may involve
+                                    confirming details you previously provided.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Processing</h4>
+                                <p>Once verified, we will process your request within 30 days. Your data will be
+                                    permanently removed from our active systems.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Confirmation</h4>
+                                <p>You will receive confirmation once your data has been deleted. We will contact you
+                                    using your preferred method.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="legal-section">
+                    <h2>Important Notes</h2>
+                    <div class="highlight-box warning">
+                        <h4><i class="fas fa-exclamation-triangle"></i> Please Be Aware</h4>
+                        <ul>
+                            <li>Data deletion is <strong>permanent and irreversible</strong></li>
+                            <li>You will need to re-register if you wish to use our services again</li>
+                            <li>Any loyalty points or credits will be forfeited</li>
+                            <li>Some data may be retained if required by law (e.g., financial records)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="legal-section">
+                    <h2>Contact Us</h2>
+                    <p>If you have any questions about data deletion, please contact us:</p>
+                    <div class="contact-info-box">
+                        <p><i class="fas fa-building"></i> <strong>Mudiwadiwa</strong></p>
+                        <p><i class="fas fa-map-marker-alt"></i> Shop 10, Budiriro 4 Shopping Centre, Harare, Zimbabwe</p>
+                        <p><i class="fas fa-phone-alt"></i> <a href="tel:+263773009040">+263 77 300 9040</a></p>
+                    </div>
+                </div>
+
+                <div class="legal-links">
+                    <a href="privacy-policy.html"><i class="fas fa-shield-alt"></i> Privacy Policy</a>
+                    <a href="terms-of-service.html"><i class="fas fa-file-contract"></i> Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand"><a href="index.html" class="footer-logo"><span
+                            class="logo-text">Mudiwadiwa</span><span class="logo-subtext">Traditional Beauty</span></a>
+                    <p>Traditional beauty products for ladies. Naturally made, authentically African.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="data-deletion.html">Data Deletion</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Shop 10, Budiriro 4 Shopping Centre</p>
+                    <p><i class="fas fa-phone-alt"></i> <a href="tel:+263773009040">+263 77 300 9040</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mudiwadiwa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/263773009040" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <button class="back-to-top visible" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('deletionForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const btn = this.querySelector('button[type="submit"]');
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> <span>Submitting...</span>';
+            btn.disabled = true;
+            setTimeout(() => {
+                this.innerHTML = '<div class="success-message"><i class="fas fa-check-circle"></i><h3>Request Submitted Successfully</h3><p>We have received your data deletion request. We will verify your identity and process your request within 30 days. You will receive confirmation once completed.</p><a href="index.html" class="btn btn-primary"><span>Return to Home</span></a></div>';
+            }, 2000);
+        });
+    </script>
+</body>
+
+</html>

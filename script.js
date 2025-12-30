@@ -1,5 +1,5 @@
 // =============================================
-// Thandiwe Beauty Shop - Main JavaScript
+// Mudiwadiwa - Traditional Beauty Products
 // =============================================
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -219,18 +219,18 @@ function initContactForm() {
             successMessage.innerHTML = `
                 <i class="fas fa-check-circle"></i>
                 <h4>Message Sent Successfully!</h4>
-                <p>Thank you for contacting Thandiwe Beauty Shop. We'll get back to you soon!</p>
+                <p>Thank you for contacting Mudiwadiwa. We'll get back to you soon!</p>
             `;
             successMessage.style.cssText = `
                 text-align: center;
                 padding: 2rem;
-                background: linear-gradient(135deg, rgba(201,168,124,0.1) 0%, rgba(212,175,55,0.1) 100%);
+                background: linear-gradient(135deg, rgba(13,99,158,0.1) 0%, rgba(38,178,253,0.1) 100%);
                 border-radius: 16px;
                 margin-top: 1rem;
             `;
             successMessage.querySelector('i').style.cssText = `
                 font-size: 3rem;
-                color: #c9a87c;
+                color: #26b2fd;
                 margin-bottom: 1rem;
             `;
             successMessage.querySelector('h4').style.cssText = `
@@ -309,4 +309,4 @@ document.addEventListener('DOMContentLoaded', () => {
     images.forEach(img => imageObserver.observe(img));
 });
 
-console.log('Thandiwe Beauty Shop website loaded successfully! 💄✨');
+console.log('Mudiwadiwa website loaded successfully!');
